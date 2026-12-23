@@ -1,0 +1,12 @@
+{
+  "name": "online-university-system",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server/index.ts",
+    "seed": "node --disable-warning=ExperimentalWarning server/db/seed.ts --reset",
+    "test": "node --disable-warning=ExperimentalWarning tests/e2e.ts"
+  }
+}
